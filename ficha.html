@@ -17,6 +17,7 @@
     <link rel="stylesheet" href="CSS/styleFicha.css"> <!-- Ficha -->
     <link rel="stylesheet" href="CSS/styleAtributos.css"> <!-- Atributos -->
     <link rel="stylesheet" href="CSS/styleRituais.css"> <!-- painel de rituais -->
+    <link rel="stylesheet" href="CSS/stylePessoas.css"> <!-- painel de pessoas importantes -->
     <link rel="stylesheet" href="CSS/styleHexagono.css"> <!-- atributos em hexágono e tooltip -->
     <link rel="stylesheet" href="CSS/styleSaude.css"> <!-- Saude Defesa e Resistência -->
     <link rel="stylesheet" href="CSS/styleArmas.css"> <!-- Armas -->
@@ -36,6 +37,7 @@
     <script src="Js/scriptInfoGeral.js" type="module"></script>
     <script src="Js/scriptRetrato.js" type="module"></script> <!-- "i" do nome: imagem do personagem -->
     <script src="Js/scriptRituais.js" type="module"></script> <!-- painel de rituais -->
+    <script src="Js/scriptPessoas.js" type="module"></script> <!-- painel de pessoas importantes -->
     <script src="Js/scriptInventario.js" type="module"></script>
     <script src="Js/scriptRecebimentos.js" type="module"></script> <!-- itens, UpGrades e habilidades enviados pelo mestre -->
     <script src="Js/scriptMenu.js" type="module"></script>
@@ -445,6 +447,19 @@
                 <div class="listaRituais"></div>
                 <button type="button" class="novoRitual">+ Novo ritual</button>
                 <input type="hidden" name="rituais" id="rituais">
+            </div>
+
+            <!-- Pessoas importantes: aba na lateral (abaixo de Rituais) e painel com um cartão por pessoa:
+                 nome, até 3 corações ou até 3 caveiras (Js/scriptPessoas.js).
+                 Salvas juntas no campo escondido "pessoasImportantes" (JSON). -->
+            <button type="button" class="abaPessoasImportantes" aria-expanded="false" aria-controls="painelPessoasImportantes">
+                <span class="txtBlackPericia2">PESSOAS<br>IMPORTANTES</span>
+            </button>
+            <div class="painelPessoasImportantes" id="painelPessoasImportantes" role="dialog" aria-label="Pessoas Importantes" hidden>
+                <p class="txtBlackPericia">PESSOAS IMPORTANTES</p>
+                <div class="listaPessoasImportantes"></div>
+                <button type="button" class="novaPessoaImportante">+ Nova pessoa importante</button>
+                <input type="hidden" name="pessoasImportantes" id="pessoasImportantes">
             </div>
 
             <div class="container-third">
